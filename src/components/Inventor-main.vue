@@ -611,8 +611,5 @@
         display: none;
       }
     }
-
-    
-
   }
 </style>
